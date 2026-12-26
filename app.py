@@ -71,6 +71,8 @@ def load_users():
         data=json.loads(USERS_PATH.read_text(encoding="utf-8"))
         if isinstance(data,dict):
             data.setdefault("demo",defaults["demo"])
+            data["demo"]["password"]="demo123"
+            data["demo"].setdefault("profile",default_profile())
             return data
     except (json.JSONDecodeError,OSError):
         pass
