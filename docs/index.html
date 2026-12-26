@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="description" content="Startup Radar помогает пройти путь от идеи до первых клиентов: найти возможности, проверить гипотезу и развить проект.">
+  <title>Startup Radar — от идеи к первым клиентам</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17231f;--muted:#69756f;--paper:#f6f7f3;--green:#245c49;--green2:#dcebe2;--lime:#c8e3a4;--line:#e4e9e3;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .nav{height:86px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px;font:800 19px Manrope,sans-serif;letter-spacing:-.05em}
+    .mark{width:34px;height:34px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center;font-size:19px}
+    .navlinks{display:flex;align-items:center;gap:30px;color:#66736b;font-size:14px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:14px 21px;background:var(--green);color:white;font-weight:700;font-size:14px;border:1px solid var(--green);transition:.2s}
+    .btn:hover{background:#193f32;transform:translateY(-1px)}.btn-light{background:transparent;color:var(--ink);border-color:#d5ded6}
+    .hero{margin:24px auto 0;background:#e9efe8;border:1px solid #dfe8df;border-radius:30px;padding:72px 68px;min-height:510px;position:relative;overflow:hidden;display:flex;align-items:center}
+    .hero-content{max-width:680px;position:relative;z-index:2}.chip{display:inline-flex;border:1px solid #cbd9ce;border-radius:30px;padding:8px 13px;color:#426451;font-size:12px;font-weight:700;background:#ffffff59}
+    .eyebrow{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:var(--green);margin-top:30px}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.055em}h1{font-size:clamp(44px,6.2vw,76px);line-height:1.02;margin:16px 0 20px;font-weight:800}
+    .lead{max-width:590px;color:#5e6d64;font-size:17px;line-height:1.75;margin:0 0 28px}
+    .orb{position:absolute;width:360px;height:360px;border-radius:50%;right:5%;top:16%;background:var(--lime);opacity:.62}
+    .orb:before{content:"";position:absolute;width:124px;height:124px;left:118px;top:118px;border-radius:50%;background:var(--green);box-shadow:0 0 0 26px #245c4918,0 0 0 58px #245c490d}
+    .orb:after{content:"";position:absolute;inset:42px;border:1px solid #8eae8d;border-radius:50%}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    section{padding:94px 0 0}.kicker{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .heading{font:800 clamp(29px,4vw,43px)/1.12 Manrope,sans-serif;letter-spacing:-.055em;margin:12px 0}
+    .sub{color:var(--muted);font-size:16px;line-height:1.75;max-width:680px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+    .card{background:white;border:1px solid var(--line);border-radius:21px;padding:26px}
+    .icon{width:44px;height:44px;background:var(--green2);border-radius:14px;display:grid;place-items:center;font-size:20px}
+    .card h3{font-size:19px;margin:18px 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+    .step{background:white;border:1px solid var(--line);border-radius:20px;padding:23px}
+    .num{font:800 30px Manrope,sans-serif;color:#9eb8a4}.step h3{font-size:17px;margin:15px 0 8px}.step p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}
+    .split{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    .manifesto{background:#1e4437;border-radius:25px;padding:38px;color:white}
+    .manifesto .kicker{color:var(--lime)}.manifesto h2{font-size:34px;line-height:1.1;margin:15px 0}
+    .manifesto p{color:#d1dfd5;line-height:1.8;font-size:14px}
+    .audience{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{padding:9px 13px;border:1px solid #dce4dc;border-radius:30px;color:#53645a;font-size:13px;background:#fff}
+    .cta{margin-top:94px;background:#e9efe8;border:1px solid #dfe8df;border-radius:26px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .cta h2{font-size:34px;margin:0 0 9px}.cta p{color:var(--muted);margin:0;line-height:1.6}
+    footer{margin-top:65px;padding:26px 0 36px;border-top:1px solid var(--line);color:#87928b;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:800px){.navlinks a:not(.btn){display:none}.hero{padding:42px 28px;min-height:480px}.orb{right:-190px;top:35%;opacity:.25}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column}.wrap{width:min(100% - 32px,1160px)}section{padding-top:68px}}
+    @media(max-width:480px){.steps{grid-template-columns:1fr}.hero{padding:35px 22px}.lead{font-size:15px}.nav{height:72px}.cta{padding:28px}.cta h2{font-size:28px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#"><span class="mark">✳</span> startup radar</a>
+    <nav class="navlinks" aria-label="Основная навигация">
+      <a href="#about">О платформе</a><a href="#how">Как это работает</a><a href="#audience">Для кого</a>
+      <a class="btn" href="https://github.com/EgorAlexandrow/startup-radar" target="_blank" rel="noreferrer">Проект на GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="orb" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="chip">Платформа для тех, кто создаёт новое</span>
+        <div class="eyebrow">От первой мысли — к первому клиенту</div>
+        <h1>Идея заслуживает<br>шанса стать бизнесом.</h1>
+        <p class="lead">Startup Radar помогает начинающим предпринимателям пройти путь от идеи до первых продаж: найти возможности, проверить гипотезу, подготовить проект и встретить своих первых клиентов.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#about">Познакомиться с платформой →</a>
+          <a class="btn btn-light" href="https://github.com/EgorAlexandrow/startup-radar" target="_blank" rel="noreferrer">Посмотреть проект</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="kicker">Кто мы</div>
+      <h2 class="heading">Не просто каталог возможностей.</h2>
+      <p class="sub">Мы — навигатор и практический помощник для людей, которые хотят превратить перспективную идею в жизнеспособный проект. Собираем полезные ресурсы в одном месте и помогаем понять, что делать дальше.</p>
+      <div class="grid3">
+        <article class="card"><div class="icon">◎</div><h3>Находим возможности</h3><p>Гранты, акселераторы, конкурсы, экспертные встречи и программы поддержки — с подбором под ваш проект.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Помогаем развиваться</h3><p>Структурируем идею, определяем аудиторию, проверяем спрос и готовим основу для запуска продукта.</p></article>
+        <article class="card"><div class="icon">＋</div><h3>Приближаем первые продажи</h3><p>Помогаем искать потенциальных клиентов, формулировать предложение и выстраивать первые контакты.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <div class="kicker">Наша миссия</div>
+      <h2 class="heading">Сделать путь от идеи к делу понятнее.</h2>
+      <p class="sub">На старте легко потеряться: непонятно, где искать поддержку, как проверить идею и кому предложить продукт. Мы соединяем информацию, инструменты и людей, чтобы у основателя появился ясный следующий шаг.</p>
+    </section>
+
+    <section id="how">
+      <div class="kicker">Как это работает</div>
+      <h2 class="heading">Четыре этапа — один маршрут.</h2>
+      <div class="steps">
+        <article class="step"><div class="num">01</div><h3>Определяем точку старта</h3><p>Идея, команда, стадия проекта и цели.</p></article>
+        <article class="step"><div class="num">02</div><h3>Подбираем возможности</h3><p>Программы, гранты и подходящие акселераторы.</p></article>
+        <article class="step"><div class="num">03</div><h3>Развиваем проект</h3><p>Аудитория, ценность, MVP и бизнес-модель.</p></article>
+        <article class="step"><div class="num">04</div><h3>Ищем первых клиентов</h3><p>Лиды, предложения, обратная связь и первые сделки.</p></article>
+      </div>
+    </section>
+
+    <section id="audience" class="split">
+      <div>
+        <div class="kicker">Для кого</div>
+        <h2 class="heading">Для тех, кто только начинает — и тех, кто уже пробует.</h2>
+        <p class="sub">Студенты, исследователи, начинающие команды и независимые основатели. Не обязательно иметь готовый продукт: можно прийти с идеей, вопросом или желанием найти команду.</p>
+        <div class="audience"><span class="pill">Студенты</span><span class="pill">Исследователи</span><span class="pill">Начинающие команды</span><span class="pill">Основатели</span></div>
+      </div>
+      <aside class="manifesto"><div class="kicker">Наш принцип</div><h2>Меньше хаоса.<br>Больше движения.</h2><p>Не обещаем мгновенный успех. Помогаем разобраться в задаче, найти нужные ресурсы и сделать следующий проверяемый шаг.</p></aside>
+    </section>
+
+    <div class="cta">
+      <div><h2>У каждой идеи есть следующий шаг.</h2><p>Посмотрите, как устроен проект, и следите за развитием Startup Radar.</p></div>
+      <a class="btn" href="https://github.com/EgorAlexandrow/startup-radar" target="_blank" rel="noreferrer">Открыть репозиторий ↗</a>
+    </div>
+  </main>
+
+  <footer class="wrap"><div class="foot"><span>✳ startup radar</span><span>От идеи — к первым клиентам.</span></div></footer>
+</body>
+</html>
